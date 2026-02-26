@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TP JavaScript</title>
+  </head>
+  <body>
+    <h1>Exercice 4</h1>
+    
+
+    <script>
+    let prenom=prompt("Quel est votre prénom ?");
+    if (prenom !== null && prenom !== ""){
+    
+    let age=prompt("Quel est votre âge ?");
+    
+    if(age !== null && age !== ""){ // j'ai fait un erreur au début alors j'apris que  si on a calculé l'age avant de verifier quelle est vide ->il donne 0 -> 0converti une chaine vide donne 0
+      age=Number(age);
+    let anneeNaissance = 2026 - age;
+      alert("Bonjour "+prenom +"! Vous êtes né(e) vers "+anneeNaissance +".");}
+    else {alert("Vous n'avez pas saisi votre age !");}
+    
+   let confirmation=confirm("Afficher dans la console ?");
+    if (confirmation==true) {console.log(prenom,age,anneeNaissance); }
+    }
+    else  {
+    alert("Vous n'avez pas saisi votre prénom !");
+}
+
+    </script>
+  </body>
+</html>

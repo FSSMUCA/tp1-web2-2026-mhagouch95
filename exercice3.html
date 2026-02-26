@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TP JavaScript</title>
+  </head>
+  <body>
+    <h1>Exercice 3</h1>
+    
+
+    <script>
+     const TAUX_TVA=0.20;
+     let prixHT=150;
+     let prixTTC = prixHT + (TAUX_TVA * prixHT);
+
+    // sans backticks  console.log("Prix HT : "+prixHT +"€| TVA" +("("+TAUX_TVA*100+"%")+")"+ ":"+ prixHT*TAUX_TVA+"€ |"+ "Prix TTC:"+ prixTTC +"€");
+     console.log(`Prix HT : ${prixHT} € | TVA (${TAUX_TVA * 100}%) : ${prixHT * TAUX_TVA} € | Prix TTC : ${prixTTC} €`);
+     //TAUX_TVA=0.50;
+    // console.log("Prix HT : "+prixHT +"€| TVA" +("("+TAUX_TVA*100+"%")+")"+ ":"+ prixHT*TAUX_TVA+"€ |"+ "Prix TTC:"+ prixTTC +"€");
+    // 5.La modification de TAUX_TVA provoque une erreur car cette dérnière est une constante.
+    </script>
+  </body>
+</html>
